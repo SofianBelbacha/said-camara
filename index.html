@@ -20,10 +20,10 @@
   <meta name="theme-color" content="#0a1224">
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322d3ee'/%3E%3Cpath d='M8 23V10l8 8 8-8v13' fill='none' stroke='%230a1224' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/i18n.js" defer></script>
-  <script src="data/projets.js" defer></script>
-  <script src="js/script.js" defer></script>
+  <link rel="stylesheet" href="public/css/style.css">
+  <script src="public/js/i18n.js" defer></script>
+  <script src="public/data/projets.js" defer></script>
+  <script src="public/js/script.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#contenu" data-t>Aller au contenu</a>
@@ -45,7 +45,7 @@
         <li><a href="#certifications" data-t>Certifications</a></li>
         <li><a href="#activites" data-t>Activités</a></li>
         <li><a href="#contact" data-t>Contact</a></li>
-        <li><a class="cv" href="cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf">CV</a></li>
+        <li><a class="cv" href="public/cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf">CV</a></li>
       </ul>
     </nav>
 
@@ -71,13 +71,13 @@
           <li class="pill" data-t>Recherche d'alternance</li>
         </ul>
         <p class="actions">
-          <a class="btn" href="cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf" data-t>Télécharger mon CV</a>
+          <a class="btn" href="public/cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf" data-t>Télécharger mon CV</a>
           <a class="btn btn-ghost" href="#contact" data-t>Me contacter</a>
         </p>
       </div>
 
       <div class="portrait" data-initials="MC">
-        <img src="images/photo.jpg" width="640" height="800" alt="Photo professionnelle de Mohamed Saïd CAMARA" data-ta="alt" decoding="async">
+        <img src="public/images/photo.jpg" width="640" height="800" alt="Photo professionnelle de Mohamed Saïd CAMARA" data-ta="alt" decoding="async">
       </div>
     </section>
 
@@ -316,7 +316,7 @@
         <p class="actions">
           <!-- Le téléphone n'est affiché qu'au clic (a + b = numéro). -->
           <button class="btn btn-ghost" type="button" id="reveal-tel" data-a="06 02" data-b="35 82 61" data-t>Afficher mon téléphone</button>
-          <a class="btn" href="cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf" data-t>Télécharger mon CV (PDF)</a>
+          <a class="btn" href="public/cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf" data-t>Télécharger mon CV (PDF)</a>
         </p>
         <noscript>
           <p>Pour afficher mes coordonnées, activez JavaScript. / To display my contact details, please enable JavaScript. E-mail : Mohamed_Said.CAMARA [arobase] etu.uca.fr</p>
@@ -328,7 +328,7 @@
 
   <footer class="site-footer">
     <p>© <span id="annee">2026</span> Mohamed Saïd CAMARA · <span data-t>Portfolio réalisé dans le cadre du BUT Réseaux et Télécommunications.</span></p>
-    <p class="admin-link"><a href="admin/" rel="nofollow" data-t>Administration</a></p>
+    <p class="admin-link"><a href="public/admin/" rel="nofollow" data-t>Administration</a></p>
   </footer>
 </body>
 </html>
