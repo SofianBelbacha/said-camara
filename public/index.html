@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Saïd CAMARA – Portfolio BUT R&amp;T</title>
+  <meta name="description" content="Portfolio de Mohamed Saïd CAMARA, étudiant en première année de BUT Réseaux et Télécommunications à l&#x27;IUT Clermont Auvergne, avec de premières bases en réseaux et systèmes et un projet d&#x27;orientation vers la cybersécurité.">
+
+  <!--
+    SÉCURITÉ (à ne pas supprimer) :
+    1. Content-Security-Policy : le navigateur refuse tout script, style, image
+       ou contenu qui ne vient pas de ce site.
+    2. referrer "no-referrer" : le site ne transmet pas son adresse aux sites externes.
+    3. robots "noindex" : la page n'apparaît pas dans Google tant que tu ne
+       supprimes pas cette ligne (à faire à la fin, après accord du professeur).
+  -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a1224">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322d3ee'/%3E%3Cpath d='M8 23V10l8 8 8-8v13' fill='none' stroke='%230a1224' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="data/projets.js" defer></script>
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu" data-t>Aller au contenu</a>
+
+  <!-- Barre de menu horizontale : chaque lien est un onglet. Le sélecteur FR | EN est à droite. -->
+  <header class="top">
+    <a class="brand" href="#accueil" aria-label="Accueil" data-ta="aria-label">
+      <span class="brand-badge" aria-hidden="true">MC</span>
+      <span class="brand-name">Mohamed Saïd CAMARA</span>
+    </a>
+
+    <nav id="nav" aria-label="Sections du portfolio" data-ta="aria-label">
+      <ul class="menu">
+        <li><a href="#apropos" data-t>À propos</a></li>
+        <li><a href="#formation" data-t>Formation</a></li>
+        <li><a href="#competences" data-t>Compétences</a></li>
+        <li><a href="#projets" data-t>Projets</a></li>
+        <li><a href="#experiences" data-t>Expériences</a></li>
+        <li><a href="#certifications" data-t>Certifications</a></li>
+        <li><a href="#activites" data-t>Activités</a></li>
+        <li><a href="#contact" data-t>Contact</a></li>
+        <li><a class="cv" href="cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf">CV</a></li>
+      </ul>
+    </nav>
+
+    <div class="lang" role="group" aria-label="Langue" data-ta="aria-label">
+      <button type="button" data-lang="fr" aria-pressed="true" lang="fr">FR</button>
+      <span aria-hidden="true">|</span>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="section hero" aria-labelledby="titre-accueil">
+      <div class="hero-text">
+        <h1 id="titre-accueil">Mohamed Saïd CAMARA</h1>
+        <p class="role" data-t>Étudiant en 1re année de BUT Réseaux et Télécommunications</p>
+        <p class="school">IUT Clermont Auvergne</p>
+        <p class="lead" data-t>Titulaire d'un baccalauréat professionnel Systèmes numériques, je développe mes compétences en réseaux, systèmes et infrastructures informatiques. Mon parcours m'a permis d'acquérir de premières bases pratiques en configuration réseau et en installation de systèmes. Je souhaite approfondir ces compétences et m'orienter progressivement vers la cybersécurité.</p>
+        <ul class="pills">
+          <li class="pill" data-t>BUT 1 Réseaux et Télécommunications</li>
+          <li class="pill" data-t>Orientation cybersécurité</li>
+          <li class="pill" data-t>Recherche d'alternance</li>
+        </ul>
+        <p class="actions">
+          <a class="btn" href="cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf" data-t>Télécharger mon CV</a>
+          <a class="btn btn-ghost" href="#contact" data-t>Me contacter</a>
+        </p>
+      </div>
+
+      <div class="portrait" data-initials="MC">
+        <img src="images/photo.jpg" width="640" height="800" alt="Photo professionnelle de Mohamed Saïd CAMARA" data-ta="alt" decoding="async">
+      </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section id="apropos" class="section" aria-labelledby="titre-apropos">
+      <h2 id="titre-apropos" data-t>À propos de moi</h2>
+      <div class="panel prose">
+        <p data-t>Actuellement étudiant en première année de BUT Réseaux et Télécommunications à l'IUT Clermont Auvergne, je m'intéresse à l'administration des réseaux, aux systèmes informatiques et à leur fonctionnement.</p>
+        <p data-t>Au cours de mon baccalauréat professionnel Systèmes numériques, obtenu en 2025 avec la mention Assez bien, j'ai réalisé différentes manipulations pratiques : configuration de commutateurs, création de VLAN, configuration d'adresses IP sur des postes, installation de systèmes d'exploitation et découverte de l'administration de serveurs.</p>
+        <p data-t>Je poursuis aujourd'hui cet apprentissage en BUT afin de consolider mes connaissances techniques, développer ma méthode de travail et progresser dans le domaine des réseaux et des télécommunications. À terme, je souhaite orienter mon parcours vers la cybersécurité.</p>
+      </div>
+    </section>
+
+    <!-- FORMATION -->
+    <section id="formation" class="section" aria-labelledby="titre-formation">
+      <h2 id="titre-formation" data-t>Formation</h2>
+      <div class="duo">
+        <article class="panel edu">
+          <p class="date" data-t>Année universitaire 2026–2027 · formation en cours</p>
+          <h3 data-t>BUT Réseaux et Télécommunications, 1re année</h3>
+          <p class="place">IUT Clermont Auvergne (63)</p>
+          <p data-t>Formation en cours, non encore diplômante. Orientation envisagée : cybersécurité à partir de la deuxième année.</p>
+        </article>
+        <article class="panel edu">
+          <p class="date" data-t>2025 · mention Assez bien</p>
+          <h3 data-t>Baccalauréat professionnel Systèmes numériques (SN)</h3>
+          <p class="place">Lycée professionnel Jacques de Flesselles, Lyon (69)</p>
+          <p data-t>Premières manipulations pratiques en réseaux et en systèmes, et stages en environnement informatique.</p>
+        </article>
+      </div>
+      <div class="docs" data-docs="formation"></div>
+    </section>
+
+    <!-- COMPÉTENCES -->
+    <section id="competences" class="section" aria-labelledby="titre-competences">
+      <h2 id="titre-competences" data-t>Compétences</h2>
+      <ul class="legend" aria-label="Légende" data-ta="aria-label">
+        <li><span class="st st-ok"></span><span data-t>Pratiquée en formation</span></li>
+        <li><span class="st st-mid"></span><span data-t>En cours de consolidation</span></li>
+        <li><span class="st st-next"></span><span data-t>À approfondir</span></li>
+      </ul>
+      <div class="skills">
+        <div class="panel">
+          <h3 data-t>Systèmes, programmation et maintenance</h3>
+          <ul class="sk">
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Installation de systèmes d'exploitation Windows (Windows 11)</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Utilisation de Linux, notamment Ubuntu et Debian</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Installation et prise en main de Windows Server</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-mid"><span class="st st-mid" aria-hidden="true"></span><span class="sk-text"><span data-t>Programmation : Python, HTML</span> <span class="sr" data-t>(En consolidation)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Assemblage PC, maintenance matérielle et diagnostic de pannes</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3 data-t>Réseaux informatiques</h3>
+          <ul class="sk">
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Configuration de switches</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Création et configuration de VLAN</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Configuration d'adresses IP sur des postes</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Manipulation d'équipements réseau Cisco, TP-Link et d'autres marques</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-mid"><span class="st st-mid" aria-hidden="true"></span><span class="sk-text"><span data-t>Manipulation de routeurs</span> <span class="sr" data-t>(En consolidation)</span></span></li>
+            <li class="sk-mid"><span class="st st-mid" aria-hidden="true"></span><span class="sk-text"><span data-t>Routage et commutation, modèles OSI et TCP/IP</span> <span class="sr" data-t>(En consolidation)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Simulation d'infrastructures réseau avec Cisco Packet Tracer</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3 data-t>Services réseau et administration</h3>
+          <ul class="sk">
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Installation et configuration de Windows Server</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-ok"><span class="st st-ok" aria-hidden="true"></span><span class="sk-text"><span data-t>Configuration et manipulation des services DHCP et DNS</span> <span class="sr" data-t>(Pratiquée)</span></span></li>
+            <li class="sk-mid"><span class="st st-mid" aria-hidden="true"></span><span class="sk-text"><span data-t>Prise en main d'Active Directory, manipulations pratiques en environnement de formation</span> <span class="sr" data-t>(En consolidation)</span></span></li>
+            <li class="sk-mid"><span class="st st-mid" aria-hidden="true"></span><span class="sk-text"><span data-t>Outils réseau : Wireshark et Nmap (initiation)</span> <span class="sr" data-t>(En consolidation)</span></span></li>
+            <li class="sk-next"><span class="st st-next" aria-hidden="true"></span><span class="sk-text"><span data-t>Sécurité des réseaux et des systèmes (orientation cybersécurité)</span> <span class="sr" data-t>(À approfondir)</span></span></li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3 data-t>Travaux pratiques en BUT R&amp;T</h3>
+          <ul class="checks">
+            <li data-t>Identification des différents types de câbles Ethernet</li>
+            <li data-t>Distinction entre les câbles U/UTP, F/UTP et S/FTP</li>
+            <li data-t>Observation des caractéristiques physiques des câbles</li>
+            <li data-t>Mesure de la résistance électrique d'un câble</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3 data-t>Langues</h3>
+          <ul class="checks">
+            <li data-t>Nationalité guinéenne</li>
+            <li data-t>Français · courant</li>
+            <li data-t>Anglais · niveau A1</li>
+            <li data-t>Soussou</li>
+            <li data-t>Poular</li>
+          </ul>
+        </div>
+        <div class="panel">
+          <h3 data-t>Qualités</h3>
+          <ul class="tags">
+            <li data-t>Rigueur</li>
+            <li data-t>Organisation</li>
+            <li data-t>Persévérance</li>
+            <li data-t>Capacité à apprendre</li>
+            <li data-t>Travail en équipe</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets" class="section" aria-labelledby="titre-projets">
+      <h2 id="titre-projets" data-t>Projets</h2>
+      <div class="panel prose" id="projets-vide">
+        <p data-t>Les projets et travaux pratiques réalisés dans le cadre du BUT seront présentés ici au fur et à mesure.</p>
+      </div>
+      <div id="projets-liste"></div>
+      <div class="docs" data-docs="projets"></div>
+      <!-- Les projets s'ajoutent dans data/projets.js (voir le guide), sans toucher à ce fichier. -->
+    </section>
+
+    <!-- EXPÉRIENCES -->
+    <section id="experiences" class="section" aria-labelledby="titre-experiences">
+      <h2 id="titre-experiences" data-t>Expériences professionnelles</h2>
+
+      <h3 class="group" data-t>Emploi</h3>
+      <details class="card" open>
+        <summary>
+          <span class="chip" aria-hidden="true">STEF</span>
+          <span class="card-title"><span class="t-main">STEF</span>
+            <small data-t>Préparateur de commandes · Lyon</small>
+            <small data-t>Janvier – août 2026</small></span>
+          <span class="arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="card-body">
+          <ul class="checks">
+            <li data-t>Préparation de commandes</li>
+            <li data-t>Respect des consignes et des procédures</li>
+            <li data-t>Organisation du travail et travail en équipe</li>
+          </ul>
+        </div>
+      </details>
+
+      <h3 class="group" data-t>Stages</h3>
+      <details class="card">
+        <summary>
+          <span class="chip" aria-hidden="true">CCI</span>
+          <span class="card-title"><span class="t-main">CCI de Lyon</span>
+            <small data-t>Stage · assistant administrateur réseau</small>
+            <small data-t>12 novembre – 20 décembre 2024 · 12 juin – 12 juillet 2023</small></span>
+          <span class="arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="card-body">
+          <ul class="checks">
+            <li data-t>Participation à l'installation et à la configuration de postes informatiques et d'équipements réseau (switchs, routeurs)</li>
+            <li data-t>Assistance à la surveillance et au dépannage du réseau local</li>
+            <li data-t>Mise à jour de la documentation technique</li>
+            <li data-t>Accompagnement d'un technicien lors d'interventions sur site</li>
+            <li data-t>Application de consignes de sécurité informatique de base (mises à jour, antivirus, gestion des mots de passe)</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="card">
+        <summary>
+          <span class="chip" aria-hidden="true">EXA</span>
+          <span class="card-title"><span class="t-main">Exadis</span>
+            <small data-t>Stage · assistance et services informatiques · Saint-Priest</small>
+            <small data-t>20 février – 10 mars 2023</small></span>
+          <span class="arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="card-body">
+          <ul class="checks">
+            <li data-t>Découverte de la maintenance d'un site web</li>
+            <li data-t>Participation à la gestion du parc informatique : inventaire et maintenance de premier niveau</li>
+          </ul>
+        </div>
+      </details>
+
+      <details class="card">
+        <summary>
+          <span class="chip" aria-hidden="true">NELG</span>
+          <span class="card-title"><span class="t-main">NELG</span>
+            <small data-t>Stage · assistance et services informatiques</small>
+            <small data-t>Août 2022</small></span>
+          <span class="arrow" aria-hidden="true"></span>
+        </summary>
+        <div class="card-body">
+          <ul class="checks">
+            <li data-t>Découverte de la maintenance d'un site web</li>
+          </ul>
+        </div>
+      </details>
+      <div class="docs" data-docs="experiences"></div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="section" aria-labelledby="titre-certifications">
+      <h2 id="titre-certifications" data-t>Certifications et attestations</h2>
+      <div class="duo">
+        <article class="panel edu">
+          <h3>Cisco Networking Academy</h3>
+          <p data-t>Badge d'initiation aux notions de base, avec l'attestation correspondante.</p>
+          <!-- Pour ajouter l'image du badge : mets-la dans images/ puis ajoute ici <img class="proof" src="images/badge-cisco.png" width="200" height="200" alt="..."> -->
+        </article>
+        <article class="panel edu">
+          <h3>PIX</h3>
+          <p data-t>Évaluation des compétences numériques.</p>
+        </article>
+      </div>
+      <div class="docs" data-docs="certifications"></div>
+    </section>
+
+    <!-- ACTIVITÉS -->
+    <section id="activites" class="section" aria-labelledby="titre-activites">
+      <h2 id="titre-activites" data-t>Activités extra-professionnelles</h2>
+      <div class="duo">
+        <article class="panel edu">
+          <p class="date" data-t>2021 – 2022</p>
+          <h3>Secours populaire</h3>
+          <p data-t>Bénévolat : accompagnement aux devoirs et participation à des activités d'apprentissage du français langue étrangère (FLE).</p>
+        </article>
+        <article class="panel edu">
+          <h3 data-t>Centres d'intérêt</h3>
+          <ul class="checks">
+            <li data-t>Football : club de Sathonay</li>
+            <li data-t>Littérature africaine francophone (Camara Laye)</li>
+            <li data-t>2023 – 2024 : théâtre, Sens Interdit, Lyon (69)</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section" aria-labelledby="titre-contact">
+      <h2 id="titre-contact" data-t>Contact</h2>
+      <div class="panel prose">
+        <p data-t>Je suis disponible pour échanger au sujet d'une opportunité d'alternance ou d'un projet en réseaux et systèmes.</p>
+        <p class="contact-line"><span class="label" data-t>E-mail</span> <a class="mail-link" id="mail-link" href="#contact" data-user="Mohamed_Said.CAMARA" data-domain="etu.uca.fr">Mohamed_Said [arobase] etu.uca.fr</a></p>
+        <p class="actions">
+          <!-- Le téléphone n'est affiché qu'au clic (a + b = numéro). -->
+          <button class="btn btn-ghost" type="button" id="reveal-tel" data-a="06 02" data-b="35 82 61" data-t>Afficher mon téléphone</button>
+          <a class="btn" href="cv/cv.pdf" download="CV-Mohamed-Said-CAMARA.pdf" data-t>Télécharger mon CV (PDF)</a>
+        </p>
+        <noscript>
+          <p>Pour afficher mes coordonnées, activez JavaScript. / To display my contact details, please enable JavaScript. E-mail : Mohamed_Said.CAMARA [arobase] etu.uca.fr</p>
+        </noscript>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="annee">2026</span> Mohamed Saïd CAMARA · <span data-t>Portfolio réalisé dans le cadre du BUT Réseaux et Télécommunications.</span></p>
+    <p class="admin-link"><a href="admin/" rel="nofollow" data-t>Administration</a></p>
+  </footer>
+</body>
+</html>

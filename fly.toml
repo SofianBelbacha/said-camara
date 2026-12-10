@@ -1,0 +1,23 @@
+# Modèle pour Fly.io : remplace "mon-portfolio-camara" par un nom unique (lettres minuscules, chiffres, tirets).
+app = "mon-portfolio-camara"
+primary_region = "cdg"
+
+[build]
+
+[env]
+  PORT = "8080"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  min_machines_running = 0
+
+[[mounts]]
+  source = "data"
+  destination = "/data"
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "256mb"

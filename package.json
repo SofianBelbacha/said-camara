@@ -1,0 +1,9 @@
+{
+  "name": "portfolio-camara",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio de Mohamed Saïd CAMARA avec espace Administration intégré (aucune dépendance).",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "hash": "node scripts/hash-password.js" },
+  "engines": { "node": ">=20" }
+}

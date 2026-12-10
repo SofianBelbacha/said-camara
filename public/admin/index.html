@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration – Portfolio</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0a1224">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2322d3ee'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <script src="admin.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="brand" href="../" aria-label="Retour au portfolio">
+      <span class="brand-badge" aria-hidden="true">MC</span>
+      <span class="brand-name">Mohamed Saïd CAMARA</span>
+    </a>
+    <nav id="nav" aria-label="Administration">
+      <ul class="menu">
+        <li><a href="../">Retour au portfolio</a></li>
+        <li><a href="#" id="btn-logout" hidden>Se déconnecter</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="admin">
+    <h1>Espace administrateur</h1>
+
+    <!-- Connexion -->
+    <section id="login-box" class="panel" hidden aria-labelledby="t-login">
+      <h2 id="t-login">Connexion</h2>
+      <form id="login-form" autocomplete="on">
+        <label>Identifiant<input id="l-user" name="username" autocomplete="username" required maxlength="100"></label>
+        <label>Mot de passe<input id="l-pass" name="password" type="password" autocomplete="current-password" required maxlength="200"></label>
+        <p class="actions"><button class="btn" type="submit">Se connecter</button></p>
+        <p id="l-msg" class="msg" role="alert"></p>
+      </form>
+    </section>
+
+    <!-- Gestion -->
+    <div id="app" hidden>
+      <section class="panel" aria-labelledby="t-form">
+        <h2 id="t-form">Ajouter un document</h2>
+        <form id="form" autocomplete="off">
+          <input type="hidden" id="f-id">
+          <div class="grid">
+            <label>Titre (français)<input id="f-titre" required maxlength="120" placeholder="Diplôme du baccalauréat professionnel SN"></label>
+            <label>Titre (anglais, facultatif)<input id="f-titre-en" maxlength="120"></label>
+            <label>Nature du justificatif<input id="f-nature" list="natures" maxlength="80" placeholder="Diplôme"></label>
+            <label>Nature (anglais, facultatif)<input id="f-nature-en" maxlength="80"></label>
+            <label>Année<input id="f-annee" inputmode="numeric" maxlength="9" placeholder="2025"></label>
+            <label>Rubrique du portfolio
+              <select id="f-section">
+                <option value="formation">Formation</option>
+                <option value="certifications">Certifications</option>
+                <option value="projets">Projets</option>
+                <option value="experiences">Expériences</option>
+              </select></label>
+            <label class="wide">Description courte (facultatif)<input id="f-desc" maxlength="200"></label>
+            <label class="wide" id="l-fichier">Fichier PDF (10 Mo maximum)<input id="f-fichier" type="file" accept="application/pdf"></label>
+          </div>
+          <datalist id="natures">
+            <option value="Diplôme"></option><option value="Relevé de notes"></option><option value="Certificat de scolarité"></option>
+            <option value="Attestation d'inscription"></option><option value="Attestation de réussite"></option><option value="Certificat de formation"></option>
+            <option value="Attestation de certification"></option><option value="Attestation de stage"></option><option value="Attestation de bénévolat"></option>
+            <option value="Compte rendu de TP"></option><option value="Schéma réseau"></option>
+          </datalist>
+          <p class="note">Un nouveau document est <strong>invisible</strong> par défaut. Avant de le rendre visible, masque dans le PDF le numéro INE, le numéro étudiant, la date de naissance, l'adresse et la signature.</p>
+          <p class="actions">
+            <button class="btn" type="submit" id="btn-save">Enregistrer</button>
+            <button class="btn btn-ghost" type="button" id="btn-cancel" hidden>Annuler la modification</button>
+          </p>
+          <p id="f-msg" class="msg" role="status"></p>
+        </form>
+      </section>
+
+      <section class="panel" aria-labelledby="t-liste">
+        <h2 id="t-liste">Mes documents</h2>
+        <div class="scroll">
+          <table>
+            <thead><tr><th>Document</th><th>Rubrique</th><th>Année</th><th>Visibilité sur le portfolio public</th><th>Actions</th></tr></thead>
+            <tbody id="liste"></tbody>
+          </table>
+        </div>
+        <p id="vide" class="muted">Aucun document pour le moment.</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
